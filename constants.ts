@@ -1,0 +1,111 @@
+import { Driver, DriverStatus, Notification } from './types';
+
+export const MAP_CENTER = { lat: 51.5134, lng: -0.0890 }; // Near Bank of England, London
+
+export const MOCK_NOTIFICATIONS: Notification[] = [
+  { id: '1', title: 'System Update', message: 'Map data updated successfully.', time: '2m ago', type: 'success', read: false },
+  { id: '2', title: 'Driver Alert', message: 'Ralph Edwards reported a breakdown near Tower Bridge.', time: '15m ago', type: 'warning', read: false },
+  { id: '3', title: 'New Driver', message: 'Jane Doe started her shift in Sector 4.', time: '1h ago', type: 'info', read: true },
+  { id: '4', title: 'Route Optimization', message: 'AI route suggestions are now active for all drivers.', time: '3h ago', type: 'info', read: true },
+];
+
+export const MOCK_DRIVERS: Driver[] = [
+  {
+    id: 'ID987623',
+    name: 'Bessie Cooper',
+    avatar: 'https://picsum.photos/100/100?random=1',
+    plateNumber: 'CV987623',
+    status: DriverStatus.ISSUE,
+    timeOnline: '6h 30min',
+    location: { lat: 51.5138, lng: -0.0885 },
+    rotation: 45,
+    phoneNumber: '+44 20 7123 4567',
+    currentOrder: {
+      id: '#20796',
+      time: '2:45 PM',
+      distance: '7km',
+      duration: '32min',
+      pickup: "4 St Dunstan's Hill, London EC3R 8AD, UK",
+      dropoff: "Fairclough St 12, London E1 1NT, UK",
+      status: 'issue',
+      issueDescription: 'Cannot be delivered'
+    }
+  },
+  {
+    id: 'ID123456',
+    name: 'Darrell Steward',
+    avatar: 'https://picsum.photos/100/100?random=2',
+    plateNumber: 'AV982364',
+    status: DriverStatus.ON_TIME,
+    timeOnline: '4h 15min',
+    location: { lat: 51.5120, lng: -0.0910 },
+    rotation: 270,
+    phoneNumber: '+44 20 7123 4568',
+  },
+  {
+    id: 'ID789012',
+    name: 'Ralph Edwards',
+    avatar: 'https://picsum.photos/100/100?random=3',
+    plateNumber: 'CN67623',
+    status: DriverStatus.PARKED,
+    timeOnline: '2h 05min',
+    location: { lat: 51.5155, lng: -0.0860 },
+    rotation: 0,
+    phoneNumber: '+44 20 7123 4569',
+  },
+  {
+    id: 'ID345678',
+    name: 'Leslie Alexander',
+    avatar: 'https://picsum.photos/100/100?random=4',
+    plateNumber: 'CB187623',
+    status: DriverStatus.PARKED,
+    timeOnline: '8h 00min',
+    location: { lat: 51.5145, lng: -0.0875 },
+    rotation: 180,
+    phoneNumber: '+44 20 7123 4570',
+  },
+  {
+    id: 'ID901234',
+    name: 'Brooklyn Simmons',
+    avatar: 'https://picsum.photos/100/100?random=5',
+    plateNumber: 'CV987623',
+    status: DriverStatus.PARKED,
+    timeOnline: '1h 45min',
+    location: { lat: 51.5110, lng: -0.0850 },
+    rotation: 90,
+    phoneNumber: '+44 20 7123 4571',
+  },
+    {
+    id: 'ID551234',
+    name: 'Alex Ardanou',
+    avatar: 'https://picsum.photos/100/100?random=6',
+    plateNumber: 'CR612623',
+    status: DriverStatus.DRIVING,
+    timeOnline: '3h 20min',
+    location: { lat: 51.5105, lng: -0.0880 },
+    rotation: 135,
+    phoneNumber: '+44 20 7123 4572',
+  },
+   {
+    id: 'ID667123',
+    name: 'Jane Doe',
+    avatar: 'https://picsum.photos/100/100?random=7',
+    plateNumber: 'CT127664',
+    status: DriverStatus.DRIVING,
+    timeOnline: '5h 10min',
+    location: { lat: 51.5130, lng: -0.0820 },
+    rotation: 315,
+    phoneNumber: '+44 20 7123 4573',
+  },
+  {
+    id: 'ID889011',
+    name: 'John Smith',
+    avatar: 'https://picsum.photos/100/100?random=8',
+    plateNumber: 'CV123456',
+    status: DriverStatus.DRIVING,
+    timeOnline: '7h 50min',
+    location: { lat: 51.5125, lng: -0.0865 },
+    rotation: 10,
+    phoneNumber: '+44 20 7123 4574',
+  }
+];
